@@ -1,0 +1,59 @@
+QNATIVE EVALUATION LICENSE
+
+Copyright (c) 2026 Quantag IT Solutions GmbH, Mühldorfstraße 8, 81671 München, Germany.
+All rights reserved.
+
+1. Scope. This license applies to the QNative software of Quantag IT Solutions GmbH ("Quantag"): its programs,
+   libraries, add-ins, extensions, scripts, source code and documentation, in any form, as provided by Quantag (the
+   "Software"), except the components listed in section 10, which are under their own licenses.
+
+2. Evaluation license. Quantag grants you, free of charge, a non-exclusive, non-transferable, non-sublicensable,
+   revocable right to install and use the Software for thirty (30) days from its first installation (the
+   "Evaluation Period"), solely to evaluate whether you wish to obtain a commercial license. The Software may not
+   be used in production, for the processing of data in the course of a business beyond such evaluation, or to
+   provide services to third parties.
+
+3. Restrictions. Except as expressly permitted in this license or by mandatory law, you may not:
+   (a) copy the Software, other than as needed for the evaluation and one backup copy;
+   (b) distribute, publish, sell, rent, lend, sublicense or otherwise make the Software available to third parties;
+   (c) modify, translate or adapt the Software or create derivative works of it;
+   (d) decompile, disassemble or otherwise reverse engineer the Software, except as permitted by section 69e of the
+       German Copyright Act (UrhG) or other mandatory law;
+   (e) remove or alter any copyright notice, license notice or other proprietary marking;
+   (f) use the Software or knowledge gained from it to develop a competing product.
+
+4. Commercial license. Any use beyond the evaluation described in section 2 requires a separate written license
+   from Quantag. Contact: info@quantag-it.com.
+
+5. Ownership. The Software is licensed, not sold. All rights in the Software, including copyrights, remain with
+   Quantag and its licensors. Feedback you give about the Software may be used by Quantag without restriction.
+
+6. Termination. This license ends automatically at the end of the Evaluation Period, or earlier if you breach it.
+   On its end you must stop using the Software and delete all copies in your possession.
+
+7. Warranty. The Software is provided free of charge for evaluation. Quantag is liable for defects of title or
+   quality only if it has fraudulently concealed them.
+
+8. Liability. Quantag is liable without limitation for damage caused intentionally or by gross negligence, for
+   injury to life, body or health, and under the German Product Liability Act (ProdHaftG). Otherwise Quantag's
+   liability is excluded, to the extent permitted by law.
+
+9. Export control. You must comply with all export control and sanctions laws that apply to the Software and to
+   its use.
+
+10. Components under other licenses. Nothing in this license limits your rights under the licenses of:
+   (a) QISA, the QNative instruction set: its specification (docs/qarm_isa.md), runtime guide
+       (docs/qarm_runtime_guide.md), headers (include/qarm.h, qarm.inc, qarm_isa.h, qarm_lib.h, qarm_rt.h,
+       qarm_sv.h), conformance program (tests/conformance), minimal runtime (runtime/minimal) and the examples
+       examples/qarm/ghz.c, tiny_search.c, h2_vqe.c and h2.h, which are published under the Apache License,
+       Version 2.0 (LICENSE-APACHE-2.0) at https://github.com/quantag/qnative;
+   (b) QEMU, included unmodified in the Linux packages, under the GNU General Public License, version 2; its
+       complete source is published with every release;
+   (c) the QDMI headers (runtime/libqarm/qdmi), under the Apache License v2.0 with LLVM Exceptions.
+
+11. Earlier versions. Versions of the Software that Quantag published before 13 December 2026 under the Apache
+    License, Version 2.0 remain under that license. This license applies to all later versions.
+
+12. Governing law. This license is governed by the laws of the Federal Republic of Germany, excluding the UN
+    Convention on Contracts for the International Sale of Goods. If you are a merchant, a legal entity under public
+    law or a special fund under public law, the exclusive place of jurisdiction is Munich, Germany.
