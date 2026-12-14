@@ -4,4 +4,4 @@
 package qnative
 
 // Version is this module's version.
-const Version = "1.14.0"
+const Version = "1.15.0"
