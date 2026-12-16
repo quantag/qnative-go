@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-QNative-Evaluation
+// SPDX-License-Identifier: LicenseRef-QNative
 // Copyright 2026 Quantag IT Solutions GmbH
 
 //go:build windows && amd64

@@ -52,5 +52,5 @@ no cgo: a program builds with `CGO_ENABLED=0`, needs no C compiler, carries the 
 nothing else (on Linux: libcurl and libgomp, which most systems have). The environment variable `QNATIVE_LIBRARY`
 names another library to load instead.
 
-Documentation: https://docs.qnative.site/runtimes/go.html. QNative is licensed under the QNative Evaluation License
+Documentation: https://docs.qnative.site/runtimes/go.html. QNative is licensed under the QNative License
 (the file `LICENSE`).

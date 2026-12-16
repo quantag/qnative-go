@@ -1,59 +1,74 @@
-QNATIVE EVALUATION LICENSE
+QNATIVE LICENSE
+Version 1.0, 15 December 2026
 
 Copyright (c) 2026 Quantag IT Solutions GmbH, Mühldorfstraße 8, 81671 München, Germany.
 All rights reserved.
 
 1. Scope. This license applies to the QNative software of Quantag IT Solutions GmbH ("Quantag"): its programs,
-   libraries, add-ins, extensions, scripts, source code and documentation, in any form, as provided by Quantag (the
-   "Software"), except the components listed in section 10, which are under their own licenses.
+   libraries, add-ins, extensions, packages, scripts and documentation, in the form provided by Quantag, and the
+   source code of its engine (the folder qkernel and everything built from it) (the "Software"), except the
+   components listed in section 11, which are under their own licenses.
 
-2. Evaluation license. Quantag grants you, free of charge, a non-exclusive, non-transferable, non-sublicensable,
-   revocable right to install and use the Software for thirty (30) days from its first installation (the
-   "Evaluation Period"), solely to evaluate whether you wish to obtain a commercial license. The Software may not
-   be used in production, for the processing of data in the course of a business beyond such evaluation, or to
-   provide services to third parties.
+2. Free use. Quantag grants you, free of charge and without time limit, a non-exclusive, worldwide,
+   non-transferable, non-sublicensable right to install and use the Software:
+   (a) as a natural person, for your own personal, non-commercial purposes;
+   (b) for teaching and learning, as a student, teacher or educational institution;
+   (c) for non-commercial research at a university or research institution, including the publication of its
+       results. Quantag asks you to cite QNative in such publications;
+   (d) as any company or other organization, to evaluate the Software, for ninety (90) days from its first
+       installation in that organization (the "Evaluation Period").
+   The results you obtain with the Software are yours.
 
-3. Restrictions. Except as expressly permitted in this license or by mandatory law, you may not:
-   (a) copy the Software, other than as needed for the evaluation and one backup copy;
-   (b) distribute, publish, sell, rent, lend, sublicense or otherwise make the Software available to third parties;
-   (c) modify, translate or adapt the Software or create derivative works of it;
-   (d) decompile, disassemble or otherwise reverse engineer the Software, except as permitted by section 69e of the
+3. Commercial use. Any other use requires a commercial license from Quantag, in particular: use in the course of
+   a business after the Evaluation Period; use in production; use in or with products or services offered to third
+   parties, including as a hosted service; and research commissioned or paid for by a company. Contact:
+   info@quantag-it.com.
+
+4. Redistribution. You may pass on unmodified packages of the Software, as Quantag published them, free of charge
+   and together with this license and its notices, to others for the uses permitted in section 2. You may not sell,
+   rent or lend the Software, and you may not distribute modified versions of it.
+
+5. Restrictions. Except as expressly permitted in this license or by mandatory law, you may not:
+   (a) modify, translate or adapt the Software or create derivative works of it;
+   (b) decompile, disassemble or otherwise reverse engineer the Software, except as permitted by section 69e of the
        German Copyright Act (UrhG) or other mandatory law;
-   (e) remove or alter any copyright notice, license notice or other proprietary marking;
-   (f) use the Software or knowledge gained from it to develop a competing product.
+   (c) remove or alter any copyright notice, license notice or other proprietary marking;
+   (d) use the Software or knowledge gained from it to develop a product that competes with it.
 
-4. Commercial license. Any use beyond the evaluation described in section 2 requires a separate written license
-   from Quantag. Contact: info@quantag-it.com.
-
-5. Ownership. The Software is licensed, not sold. All rights in the Software, including copyrights, remain with
+6. Ownership. The Software is licensed, not sold. All rights in the Software, including copyrights, remain with
    Quantag and its licensors. Feedback you give about the Software may be used by Quantag without restriction.
 
-6. Termination. This license ends automatically at the end of the Evaluation Period, or earlier if you breach it.
-   On its end you must stop using the Software and delete all copies in your possession.
+7. Termination. The right under section 2(d) ends at the end of the Evaluation Period. Any right under this license
+   ends automatically if you breach it. When a right ends, you must stop the use it covered and, if no other right
+   covers it, delete all copies of the Software in your possession.
 
-7. Warranty. The Software is provided free of charge for evaluation. Quantag is liable for defects of title or
-   quality only if it has fraudulently concealed them.
+8. Warranty. The Software is provided free of charge. Quantag is liable for defects of title or quality only if it
+   has fraudulently concealed them.
 
-8. Liability. Quantag is liable without limitation for damage caused intentionally or by gross negligence, for
+9. Liability. Quantag is liable without limitation for damage caused intentionally or by gross negligence, for
    injury to life, body or health, and under the German Product Liability Act (ProdHaftG). Otherwise Quantag's
    liability is excluded, to the extent permitted by law.
 
-9. Export control. You must comply with all export control and sanctions laws that apply to the Software and to
-   its use.
+10. Export control. You must comply with all export control and sanctions laws that apply to the Software and to
+    its use.
 
-10. Components under other licenses. Nothing in this license limits your rights under the licenses of:
-   (a) QISA, the QNative instruction set: its specification (docs/qarm_isa.md), runtime guide
-       (docs/qarm_runtime_guide.md), headers (include/qarm.h, qarm.inc, qarm_isa.h, qarm_lib.h, qarm_rt.h,
-       qarm_sv.h), conformance program (tests/conformance), minimal runtime (runtime/minimal) and the examples
-       examples/qarm/ghz.c, tiny_search.c, h2_vqe.c and h2.h, which are published under the Apache License,
-       Version 2.0 (LICENSE-APACHE-2.0) at https://github.com/quantag/qnative;
-   (b) QEMU, included unmodified in the Linux packages, under the GNU General Public License, version 2; its
-       complete source is published with every release;
-   (c) the QDMI headers (runtime/libqarm/qdmi), under the Apache License v2.0 with LLVM Exceptions.
+11. Components under other licenses. Nothing in this license limits your rights under the licenses of:
+    (a) QISA, the QNative instruction set: its specification (docs/qarm_isa.md), runtime guide
+        (docs/qarm_runtime_guide.md), headers (include/), conformance program (tests/conformance) and minimal
+        runtime (runtime/minimal), published under the Apache License, Version 2.0 (LICENSE-APACHE-2.0) at
+        https://github.com/quantag/qnative;
+    (b) the source code of the bindings, adapters and add-ins for languages, hosts and devices (bindings/) and of the
+        examples (examples/), under the Apache License, Version 2.0. Binaries of the engine inside them, such as
+        libqarm.wasm, and the libraries the packages contain remain under this license. A file under the Apache
+        License carries the line "SPDX-License-Identifier: Apache-2.0";
+    (c) QEMU, included unmodified in the Linux packages, under the GNU General Public License, version 2; its
+        complete source is published with every release;
+    (d) the QDMI headers (qkernel/libqarm/qdmi), under the Apache License v2.0 with LLVM Exceptions.
 
-11. Earlier versions. Versions of the Software that Quantag published before 13 December 2026 under the Apache
-    License, Version 2.0 remain under that license. This license applies to all later versions.
+12. Earlier versions. Versions of the Software that Quantag published before 13 December 2026 under the Apache
+    License, Version 2.0 remain under that license. Versions published from 13 December 2026 under the QNative
+    Evaluation License may also be used under this license.
 
-12. Governing law. This license is governed by the laws of the Federal Republic of Germany, excluding the UN
+13. Governing law. This license is governed by the laws of the Federal Republic of Germany, excluding the UN
     Convention on Contracts for the International Sale of Goods. If you are a merchant, a legal entity under public
     law or a special fund under public law, the exclusive place of jurisdiction is Munich, Germany.

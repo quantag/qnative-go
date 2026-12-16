@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-QNative-Evaluation
+// SPDX-License-Identifier: Apache-2.0
 // Copyright 2026 Quantag IT Solutions GmbH
 
 // Package qnative is the QNative functions in Go: the same functions, with the same arguments and results, as the
@@ -29,7 +29,7 @@ import (
 
 // Functions is the QNative functions, in the core's order.
 var Functions = []string{"QNATIVE", "QRAND", "QCOUNTS", "QENERGY", "QVQE", "QEVOLVE", "QAOA", "QMOLECULE", "QUCCSD",
-	"QEC"}
+	"QEC", "QANNEAL"}
 
 // ------------------------------------------------------------------------------------------------ results and errors
 
